@@ -1,0 +1,52 @@
+{
+  "name": "drift-detector-agent",
+  "version": "0.1.0",
+  "description": "Agentic pattern for keeping a code-as-spec in sync with real-world observations. The agent reasons over actual data your system receives, not external documentation, and emits a structured verdict that you can turn into a pull request.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "example:minimal": "tsx examples/01-minimal.ts",
+    "example:csv": "tsx examples/02-csv-schema.ts",
+    "example:api": "tsx examples/03-api-response.ts"
+  },
+  "keywords": [
+    "agent",
+    "agentic",
+    "ai",
+    "llm",
+    "drift-detection",
+    "schema",
+    "spec",
+    "observability",
+    "anthropic",
+    "openai",
+    "tool-use"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
