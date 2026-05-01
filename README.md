@@ -2,6 +2,10 @@
 
 > An agentic pattern for keeping a code-as-spec in sync with the real world.
 
+[![CI](https://github.com/agentikas/drift-detector-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/agentikas/drift-detector-agent/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Open source by Agentikas](https://img.shields.io/badge/open--source-by%20Agentikas-2b6cb0)](https://github.com/agentikas)
+
 When you maintain a contract in code — an API client's response types, a CSV
 import schema, an Excel template definition, a database migration target —
 the contract eventually drifts from what your system actually receives.
@@ -224,6 +228,26 @@ template for production wiring.
    doesn't decide where to store it — that's your call.
 5. **Domain logic stays out.** The package never assumes what your spec or
    observations look like. You wire it via tools.
+
+## Maintained by Agentikas
+
+`drift-detector-agent` is part of [Agentikas](https://github.com/agentikas)'
+open-source initiative: extracting reusable agentic patterns from the
+infrastructure we build for our own products and shipping them as small,
+focused packages anyone can use.
+
+We open-source the **patterns**, not the products. Each package in the
+initiative shares three properties:
+
+1. **Domain-agnostic.** Nothing in the code knows what we use it for. The
+   examples are deliberately neutral.
+2. **Provider-agnostic.** Bring your own LLM, your own database, your own
+   deployment target.
+3. **Production-shaped.** Caps, telemetry hooks, graceful degradation,
+   tests — the things you actually need to run something at 3am.
+
+If a pattern would benefit you, take it. If you improve it, send the
+improvement back. That's the whole protocol.
 
 ## Contributing
 

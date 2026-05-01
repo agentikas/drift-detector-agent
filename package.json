@@ -39,6 +39,15 @@
     "openai",
     "tool-use"
   ],
+  "author": "Agentikas (https://github.com/agentikas)",
+  "homepage": "https://github.com/agentikas/drift-detector-agent#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agentikas/drift-detector-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agentikas/drift-detector-agent/issues"
+  },
   "license": "MIT",
   "engines": {
     "node": ">=20"
